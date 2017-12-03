@@ -2,19 +2,21 @@
 
 ### 1.1.1. Projektindító dokumentum
 
-**Ez egy egyszerű, kezdetleges képfeltöltő oldal.**
+**Ez egy egyszerű, de nagyszerű tanulmányi rendszer oldala.**
 
-Regisztráció után a felhasználó **galériákat hozhat létre**, és azokba **képeket tölthet fel**. Az app **.zip fájlokat** is kezel.
+Regisztráció után a felhasználó **beléphet a rendszerbe**, és utána fel tudja venni a számára megfelelő **szakot**.
 
-A galériáknak és a képeknek lehet **címet, leírást adni**, be lehet állítani nekik a **készítés dátumát**. Az app az **EXIF** adatokkal rendelkező .jpg fájlokból kiolvassa a készítés dátumát.
+Egy felhasználó **több szakot is felvehet**, ha úgy érzi, hogy párhuzamosan több szakot is képes teljesíteni
 
-Egy galéria vagy kép lehet **publikus**, amit minden látogató láthat; vagy lehet **privát**, amit csak senki más nem láthat.
+A felhasználó a **szakok listáját szűrheti**, hogy csak a felvett szakokat lássa, ha annyira sok szakot venne fel.
 
-A galériákhoz és képekhez **kulcsszavak rendelhetők**, és azok alapján (is) lehet keresni. Meg lehet nézni egy adott kulcsszóhoz tartozó összes képet is.
+A felhasználó ha felvette az adott szakot, **fel tudja venni az adott szakhoz tartozó tárgyak kurzusait**, azokat , amelyek számára a legmegfelelőbb.
 
-A képeket lehet **kedvelni**, egy felhasználó kedvelései mindenki számára láthatók, és a képeknél megjelennek azok, akik kedvelték.
+A felhasználó az **adott kurzuson belül** megtekintheti a **kurzus adatait**.
 
-A látogatók **böngészhetik** a publikus galériákat és képeket, és **kereshetnek** bennük.
+A kurzus adatainál a felhasználó megtaláltja a **hallgatók listáját**, a kurzus **limitét**, **jegyét**, illetve **egyéb megjegyzést**.
+
+A felhasználó a tárgyak listájánál is tud **szűrni** a sajátjaira
 
 A **moderátorok** egy nem szalonképesnek ítélt képet **priváttá tehetnek**, amely többé nem állítható vissza publikusra a felhasználó által.
 
@@ -102,4 +104,3 @@ Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
 ### 1.3.3. Képfeltöltés menete
 
 ![Képfeltöltés menete](images/story.png)
-
