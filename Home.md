@@ -18,84 +18,70 @@ A kurzus adatainál a felhasználó megtaláltja a **hallgatók listáját**, a 
 
 A felhasználó a tárgyak listájánál is tud **szűrni** a sajátjaira
 
-A **moderátorok** egy nem szalonképesnek ítélt képet **priváttá tehetnek**, amely többé nem állítható vissza publikusra a felhasználó által.
+A **tanárok** képesek  tárgyakat **létrehozni**, illetve a tárgyakhoz **kurzusokat meghírdetni**.
 
-Az **adminisztrátor** ezen felül **adhat vagy elvehet moderátori jogot**.
+Az **tanárok** ezen felül **jegyet írhatnak be**a kurzus hallgatóinak.
 
 ### 1.1.2. Funkcionális elvárások
 
 * Regisztráció
-* Publikus galériák, képek listázása
-* Galériák, képek közti keresés (kulcsszó, dátum, név alapján)
-* Találatok rendezése
-* Felhasználók listázása
-* Felhasználó adatlapjának megtekintése a galériáival és kedvelt képeivel
-* Kép megtekintéseinek és kedveléseinek megjelenítése
-* Képeknél kulcsszavak megjelenítése
-* Kulcsszavakhoz tartozó galériák és képek listázása
-* ~~Legtöbbet használt kulcsszavak listázása~~
-
-#### Tagok által elérhető funkciók
-
-* Saját galériák böngészése
-* Galéria létrehozása, módosítása, törlése
-* Galériához tartozhat:
-  - név
-  - leírás
-  - dátum (tól-ig)
-  - kulcsszavak
-* A galéria lehet publikus vagy privát
-  - A láthatóság állítása esetén a képeinek láthatósága is módosul
+* Szakok listázása
+* Tárgyak listázása
+* Szemeszterek listázása
+* Kurzus hallgatóinak listázása
+* Felhasználó saját tárgyainak listázása 
+* Felhasználó saját szakjainak listázása
+* Felhasználó saját kurzusainak listázása
+* Felhasználó saját szemesztereinek listázása
 
 
-* Kép feltöltése galériába, kép módosítása, törlése
-* Több kép feltöltése egyszerre
+#### Hallgatók által elérhető funkciók
+
+* Saját kurzusok böngészése
+* Adott szakhoz tartozó kurzusra jelentkezés
+* Hallgató számára megfelelő szakra való feljelentkezés
+* Tárgyak fevétele, hogy összegyűjtse a 27 kreditet évente
   - egyenként
   - zip állományban
-* Egy képhez tartozhat:
-  - cím
-  - leírás
-  - dátum - exif adatból automatikusan beállítódik
-  - kulcsszavak
-  - ~~személynevek (a képbeli pozícióval együtt tárolva)~~
-    * ~~a képen kattintva kijelölhető az adott személy~~
-* Egy kép lehet publikus vagy privát
-  - Publikus galériában néhány kép priváttá tehető
-  - Privát galériában néhány kép publikussá tehető
-* ~~Képek keresése személyek alapján~~
+* Egy kurzushoz tartozhat:
+  - Id
+  - kurzus neve
+  - kurzus kódja
+  - tanár
+  - kurzus kapacitása
+  - kurzusra járó hallgatók listája
+ 
+* A hallgató képes lejelentkezni az adott kurzusról, ha a **tanár** nem felel meg neki.
+ 
 
-#### Moderátorok által elérhető funkciók
+#### Tanárok által elérhető funkciók
 
-* Nem szalonképes publikus képek véglegesen priváttá állítása
+* Tárgy létrehozása
+* Adott tárgyhoz való kurzusok létrehozása
+* A kurzushoz tartozó hallgató értékelése jegy formájában
 
-#### Adminisztrátor
-
-* Felhasználóknak moderátori jog adása
-* Felhasználóktól moderátori jog elvétele
 
 ### 1.1.3. Nem funkcionális elvárások
 
 * Felhasználóbarát, egyszerű, letisztult felület
 * Keresési eredmények gyors megjelenítése
 * Jelszavas azonosítás, jelszavak biztonságos tárolása
-* Feltöltött képekhez közepes méretű és thumbnail képek generálása
-* Privát képek biztonságos elrejtése a látogatók elől
+
 
 ## 1.2. Szakterületi fogalomjegyzék
 
-* **galéria**: összefüggő képek csoportja
-* **kulcsszó**: egy rövid (1-2 szavas) kifejezés, amely összefüggésbe hozható egy galériával vagy képpel
-* **.zip fájl**: tömörített, több fájlt összefogó archívum
-* **exif adat**: képfájlokban lévő, a képre vonatkozó információk
+* **szemeszter**: egyetemen egy félév intervalluma
+* **kurzus**: egyetemen egy adott tárgyhoz tartozó csoport
+* **szak**: egyetemen a különböző tantervek elnevezése
+
 
 ## 1.3. Use-case modell
 
 ### 1.3.1. Szerepkörök
 
-* **vendég**: nem regisztrált látogató, a publikus galériákat böngészheti
-* **tag**: regisztrált és bejelentkezett látogató, aki saját galériáit menedzselheti, és kedvelhet képeket
-* **moderátor**: ellenőrzi a publikus képeket, és elrejtheti a nem megfelelőeket
-* **adminisztrátor**: moderátori jogot adhat vagy elvehet
+* **hallgató**: hallgató, kurzusokat vehet fel, amelyeken részt kell vennie, és teljesíteni kell azokat
+* **tanár**: regisztrált és bejelentkezett látogató, aki saját galériáit menedzselheti, és kedvelhet képeket
+
 
 ## 1.3.2. Use-case modell
 
