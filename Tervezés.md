@@ -21,22 +21,22 @@
 ## 2.2. Végpontok
 
 - `GET /` Főoldal
-- `GET /login` Bejelentkező oldal
+- `GET /api/user/login` Bejelentkező oldal
 - `POST /login` Bejelentkezés
-- `GET /logout` Kijelentkezés
-- `GET /register` Regisztrációs oldal
-- `POST /register` Regisztrációs adatok elküldése
+- `GET /api/user//logout` Kijelentkezés
+- `GET /api/user//register` Regisztrációs oldal
+- `POST /api/user//register` Regisztrációs adatok elküldése
 
-- `GET /subject` Tárgyak listázása
-- `GET /course-create/` kurzus hozzáadása oldal
-- `POST /course-create/` új kurzus adatainak elküldése
-- `GET /training` szakok listázása 
-- `GET /semester` szemeszter listázása
-- `POST /training/register` szak felvétele
-- `POST /semester/register` szemeszter felvétele
-- `POST /training/unregister` szak leadása
-- `POST /semester/unregister` szemeszter leadása
-- `GET /user-course-list/:id` adott kurzus hallgatóinak listázása
+- `GET /api/subject//subject` Tárgyak listázása
+- `GET /api/course//course-create/` kurzus hozzáadása oldal
+- `POST /api/course//course-create/` új kurzus adatainak elküldése
+- `GET /api/training/training` szakok listázása 
+- `GET /api/semester//semester` szemeszter listázása
+- `POST /api/training/register` szak felvétele
+- `POST /api/semester/register` szemeszter felvétele
+- `POST /api/semester//unregister` szak leadása
+- `POST /api/user/semester/unregister` szemeszter leadása
+- `GET /api/course/user-course-list/` adott kurzus hallgatóinak listázása
 
 
 
