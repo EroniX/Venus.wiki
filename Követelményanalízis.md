@@ -83,7 +83,7 @@ Az **tanárok** ezen felül **jegyet írhatnak be**a kurzus hallgatóinak.
 
 ## 1.3.2. Use-case modell
 
-![Use_case](https://github.com/Tomizzje/pictures/blob/master/folyamat.PNG)
+![Use_case](https://github.com/Tomizzje/pictures/blob/master/use_case.PNG)
 ### 1.3.3. Kurzusra való jelentkezés menete
 
-![Kurzusra való jelentkezés menete](https://i.imgur.com/W2x6kZj.png)
+![Kurzusra való jelentkezés menete](https://github.com/Tomizzje/pictures/blob/master/folyamat.PNG)
