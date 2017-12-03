@@ -3,7 +3,6 @@
 ### Felhasznált eszközök
 
 * [**Git**](https://git-scm.com/) verziókezelő
-* [**Node.js**](https://nodejs.org/en/download/current/) Javascript környezet
 * [**Github**](https://github.com/) a projekt közzétételéhez
 
 ### Fejlesztőkörnyezet felállítása
