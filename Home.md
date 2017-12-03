@@ -1,1 +1,1 @@
-Welcome to the Venus wiki!
+Üdvözöllek a Venus Wiki oldalán !
