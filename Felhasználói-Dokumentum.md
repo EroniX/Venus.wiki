@@ -23,7 +23,7 @@ Listázáskor tovább tudunk szűrni a saját felvett szakjaink listájára, ill
 
 ### Szemesterek böngészése 
 
-A felső főmenüben a **Administration** alatt, és azon belül a **Semestre**-re kattintva megtalálhatóak a szemeszterek(félévek)
+A felső főmenüben a **Administration** alatt, és azon belül a **Semester**-re kattintva megtalálhatóak a szemeszterek(félévek)
 
 A szemeszterek listázásakor képesek vagyunk felvenni egy szemesztert a **register** gombra kattintva , illetve leadhatjuk a szemesztereket a **unregister** gombra kattintva, de csak azokat, amelyeket felvettünk
 
