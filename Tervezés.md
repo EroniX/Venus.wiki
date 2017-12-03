@@ -28,7 +28,7 @@
 - `POST /register` Regisztrációs adatok elküldése
 
 - `GET /subject` Tárgyak listázása
-- `GET /course-create/ kurzus hozzáadása oldal
+- `GET /course-create/` kurzus hozzáadása oldal
 - `POST /course-create/` új kurzus adatainak elküldése
 - `GET /training` szakok listázása 
 - `GET /semester` szemeszter listázása
