@@ -40,9 +40,7 @@ Az **tanárok** ezen felül **jegyet írhatnak be**a kurzus hallgatóinak.
 * Saját kurzusok böngészése
 * Adott szakhoz tartozó kurzusra jelentkezés
 * Hallgató számára megfelelő szakra való feljelentkezés
-* Tárgyak fevétele, hogy összegyűjtse a 27 kreditet évente
-  - egyenként
-  - zip állományban
+* Tárgyak fevétele, hogy összegyűjtse a 27 kreditet évente 
 * Egy kurzushoz tartozhat:
   - Id
   - kurzus neve
@@ -87,6 +85,6 @@ Az **tanárok** ezen felül **jegyet írhatnak be**a kurzus hallgatóinak.
 
 ![Use-case diagram](images/usecase.png)
 
-### 1.3.3. Képfeltöltés menete
+### 1.3.3. Kurzusra való jelentkezés menete
 
-![Képfeltöltés menete](images/story.png)
+![Kurzusra való jelentkezés menete](images/story.png)
